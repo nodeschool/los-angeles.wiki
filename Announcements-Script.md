@@ -1,4 +1,4 @@
-Shamelessly stolen from from ![nodeschool/san-francisco wiki](https://github.com/nodeschool/sanfrancisco/wiki/Announcements-Script)
+__Shamelessly stolen from from [nodeschool/san-francisco wiki](https://github.com/nodeschool/sanfrancisco/wiki/Announcements-Script)__
 
 # Announcements Script
 
