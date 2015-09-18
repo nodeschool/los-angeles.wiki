@@ -23,6 +23,7 @@ __Shamelessly stolen from from [nodeschool/san-francisco wiki](https://github.co
 - divide people up according to the workshopper they plan to work on
 - how to summon a mentor
 - have funnnnn
+- Introduction to some workshoppers, go over [Choosing a Workshopper](https://github.com/nodeschool/sanfrancisco/wiki/Mentorship-Guidelines-and-Advice#choosing-a-workshopper) section
 
 ### CoC
 - [Link to Code of Conduct](https://github.com/nodeschool/los-angeles/wiki/Code-of-Conduct)
