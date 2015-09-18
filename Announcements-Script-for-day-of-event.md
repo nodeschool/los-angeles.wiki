@@ -41,6 +41,7 @@ __Shamelessly stolen from from [nodeschool/san-francisco wiki](https://github.co
 ### Housekeeping
 - please help us clean up
 - don't forget your stuff
+- Let's take a picture!
 
 ### Thanks
 - thanks to our hosts for hosting
