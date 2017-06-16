@@ -27,6 +27,6 @@ For all those involved in coordinating and mentoring, please look below and mark
 | Check-in / Snack and drink     | 2:00pm - 2:30pm     | Check list and hand out name tags, marker to write, Food and refreshments before we start |
 | MC Welcome / Overview | 2:15pm - 2:30pm | Introduction and explain general setup of workshop install and mentor access. Also Sponsor intro for 5 minutes: CodeSmith. Node.js overview and sample uses {{ (@username) }}  |
 | Workshop start | 2:30pm | Attendees installing/learning and asking mentors questions |
-| Workshop end | 5:30pm | Let attendees know about 30 minutes. Final help and clean up. Take a picture! |
-| Finish | 6:00pm | Go home |
+| Workshop end | 4:30pm | Let attendees know about 30 minutes. Final help and clean up. Take a picture! |
+| Finish | 5:00pm | Go home |
 
